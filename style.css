@@ -1,0 +1,10 @@
+
+body{font-family: Arial, sans-serif; background:#f7f7f9; color:#111; margin:0; padding:20px;}
+.container{max-width:900px;margin:0 auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,0.08)}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+#timer{font-weight:700}
+.question{border:1px solid #e2e2e8;padding:12px;border-radius:6px;margin-bottom:10px}
+.options label{display:block;margin:6px 0}
+.controls{display:flex;gap:10px; margin-top:10px}
+button{padding:8px 12px;border-radius:6px;border:0;background:#0066cc;color:#fff;cursor:pointer}
+button:disabled{opacity:0.5;cursor:not-allowed}

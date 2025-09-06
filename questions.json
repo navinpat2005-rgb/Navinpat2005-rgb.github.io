@@ -1,0 +1,338 @@
+{
+  "VARC": [
+    {
+      "id": "V1",
+      "q": "Choose the option that best completes the sentence: The novelist's prose was _____; readers found themselves lost in a forest of description.",
+      "options": [
+        "sparse",
+        "ornate",
+        "sterile",
+        "clinical"
+      ],
+      "a": 1
+    },
+    {
+      "id": "V2",
+      "q": "In the passage, the author chiefly implies that technological progress _____ human solitude.",
+      "options": [
+        "reduces",
+        "exacerbates",
+        "ignores",
+        "eradicates"
+      ],
+      "a": 1
+    },
+    {
+      "id": "V3",
+      "q": "Pick the word closest in meaning to 'precipitous' as used in the sentence: 'a precipitous decline in fortunes'.",
+      "options": [
+        "gradual",
+        "sudden",
+        "inevitable",
+        "mild"
+      ],
+      "a": 1
+    },
+    {
+      "id": "V4",
+      "q": "Identify the tone of this short excerpt: 'He laughed \u2014 not with joy, but as if he were testing whether anything could survive his sarcasm.'",
+      "options": [
+        "joyful",
+        "biting",
+        "indifferent",
+        "naive"
+      ],
+      "a": 1
+    },
+    {
+      "id": "V5",
+      "q": "Which choice best paraphrases: 'Her success was less an accident than the inevitable result of quiet, daily labor.'",
+      "options": [
+        "She was lucky.",
+        "Her habits produced success.",
+        "Success came overnight.",
+        "She avoided work."
+      ],
+      "a": 1
+    },
+    {
+      "id": "V6",
+      "q": "Select the option that is most opposite in meaning to 'benign' in the context 'a benign society'.",
+      "options": [
+        "friendly",
+        "malevolent",
+        "harmless",
+        "gentle"
+      ],
+      "a": 1
+    },
+    {
+      "id": "V7",
+      "q": "Choose the sentence that contains an error in usage.",
+      "options": [
+        "Neither of the boys is ready.",
+        "She advised to go early.",
+        "They have gone home.",
+        "Everyone brought their books."
+      ],
+      "a": 1
+    },
+    {
+      "id": "V8",
+      "q": "In rhetoric, a 'straw man' fallacy is best described as:",
+      "options": [
+        "attacking a weaker version of the opponent's argument",
+        "presenting strong evidence",
+        "appealing to emotions only",
+        "using irrelevant statistics"
+      ],
+      "a": 0
+    },
+    {
+      "id": "V9",
+      "q": "Which word best fits: 'The scientist\u2019s theory was _____ by new evidence.'",
+      "options": [
+        "bolstered",
+        "eroded",
+        "abandoned",
+        "ignored"
+      ],
+      "a": 0
+    },
+    {
+      "id": "V10",
+      "q": "Choose the best title for a passage about memory, time, and regret:",
+      "options": [
+        "The Clock and the Dust",
+        "A Guide to Time Management",
+        "How to Forget Everything",
+        "Winning the Lottery"
+      ],
+      "a": 0
+    }
+  ],
+  "LRDI": [
+    {
+      "id": "L1",
+      "q": "A container holds red and blue balls in ratio 3:2. If 30 balls are removed keeping same ratio, initial total could be:",
+      "options": [
+        "50",
+        "60",
+        "75",
+        "40"
+      ],
+      "a": 1
+    },
+    {
+      "id": "L2",
+      "q": "If 5 people can finish a job in 12 days, how many days for 8 people (same rate)?",
+      "options": [
+        "7.5",
+        "8",
+        "9",
+        "10"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L3",
+      "q": "A 5x5 grid \u2014 how many 1x1 squares?",
+      "options": [
+        "25",
+        "10",
+        "9",
+        "30"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L4",
+      "q": "In a survey, 120 people like tea, 90 like coffee, 30 like both. How many like at least one?",
+      "options": [
+        "180",
+        "210",
+        "150",
+        "120"
+      ],
+      "a": 2
+    },
+    {
+      "id": "L5",
+      "q": "A train passes platform in 30s. Its length is 200m and speed is?",
+      "options": [
+        "48 kmph",
+        "24 kmph",
+        "30 kmph",
+        "60 kmph"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L6",
+      "q": "From 6-digit number 123456, how many permutations where digits are increasing left to right?",
+      "options": [
+        "1",
+        "6",
+        "0",
+        "720"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L7",
+      "q": "If probability of rain is 0.3, probability it doesn't rain two days in a row is:",
+      "options": [
+        "0.49",
+        "0.6",
+        "0.7",
+        "0.09"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L8",
+      "q": "Two pipes A and B fill a tank in 10 and 15 hours. Both open, time to fill:",
+      "options": [
+        "6",
+        "7.5",
+        "8.57",
+        "9"
+      ],
+      "a": 2
+    },
+    {
+      "id": "L9",
+      "q": "Median of dataset [2,5,7,9,12] is:",
+      "options": [
+        "7",
+        "6",
+        "9",
+        "5"
+      ],
+      "a": 0
+    },
+    {
+      "id": "L10",
+      "q": "Solve: If x+y=10 and xy=21, x^2+y^2 = ?",
+      "options": [
+        "58",
+        "100",
+        "46",
+        "38"
+      ],
+      "a": 0
+    }
+  ],
+  "QA": [
+    {
+      "id": "Q1",
+      "q": "If (2x+3)=11, x = ?",
+      "options": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q2",
+      "q": "Simplify: 15% of 200 = ?",
+      "options": [
+        "30",
+        "20",
+        "25",
+        "15"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q3",
+      "q": "If a circle radius is 7, area approx (\u03c0=22/7):",
+      "options": [
+        "154",
+        "49",
+        "88",
+        "308"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q4",
+      "q": "LCM of 12 and 18 is:",
+      "options": [
+        "36",
+        "6",
+        "72",
+        "18"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q5",
+      "q": "If a sequence is arithmetic with first term 3 and common difference 2, 10th term is:",
+      "options": [
+        "21",
+        "23",
+        "20",
+        "19"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q6",
+      "q": "Solve inequality: 2x-5>1 => x > ?",
+      "options": [
+        "3",
+        "2",
+        "-2",
+        "4"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q7",
+      "q": "Convert 0.125 to fraction:",
+      "options": [
+        "1/8",
+        "1/4",
+        "3/8",
+        "2/5"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q8",
+      "q": "A discount of 20% on Rs.500 gives price:",
+      "options": [
+        "400",
+        "450",
+        "350",
+        "300"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q9",
+      "q": "If 3^x = 81, x = ?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "5"
+      ],
+      "a": 0
+    },
+    {
+      "id": "Q10",
+      "q": "Probability of picking an ace from a 52-card deck is:",
+      "options": [
+        "1/13",
+        "1/52",
+        "4/52",
+        "1/12"
+      ],
+      "a": 0
+    }
+  ]
+}
